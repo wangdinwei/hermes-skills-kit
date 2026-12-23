@@ -60,6 +60,7 @@
 | [ai-industry-intel](ai-industry-intel) | 判断一条 AI 新闻/工具是否值得投入的核查方法 |
 | [ai-content-labeling-cn](ai-content-labeling-cn) | 国内平台（抖音/小红书/B站）AI 生成内容的合规标注要求 |
 | [ai-engineer-self-evolution](ai-engineer-self-evolution) | 用 bug 记录驱动工程能力沉淀的方法（含本仓库的由来） |
+| [adversarial-review-fix-loop](adversarial-review-fix-loop) | 多轮「独立复核员挑刺 → 修 → 复送」直到签收的硬门槛流程：不加分规则、并行修复、证据纪律 |
 
 ---
 
